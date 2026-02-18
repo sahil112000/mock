@@ -1,0 +1,47 @@
+[
+    {
+      "id": 1,
+      "question": "Please introduce yourself.",
+      "ideal_answer": "My name is [YOUR FULL NAME] and I am from Surat, Gujarat, India. My Date of birth is [DD/MM/YYYY]. I have completed my 10th from [SCHOOL NAME] with [XX]% in [YEAR] and 12th from [SCHOOL NAME] with [XX]% in [YEAR]. Then after, I completed my Bachelors of Computer Applications (BCA) from Veer Narmad South Gujarat University (VNSGU) with [CGPA] in [YEAR]. We are [NUMBER] members in my family. My father is a [OCCUPATION], my mother is a [OCCUPATION], and I have a [BROTHER/SISTER]. My hobbies are [HOBBIES]."
+    },
+    {
+      "id": 2,
+      "question": "Do you understand your rules and responsibilities as a student?",
+      "ideal_answer": "Yes Ma'am, I am quite aware of my responsibilities. I have to enroll for my course on time and pay my tuition fees on time. I must attend classes regularly without unnecessary absences (maintaining 70-80% attendance). I must keep my personal info like passport and contact details up to date with the university. I will follow the work restrictions set by the UK government and ensure I do not get involved in any unauthorized or illegal activities."
+    },
+    {
+      "id": 3,
+      "question": "Do you bring any dependents along with you?",
+      "ideal_answer": "No Sir/Ma'am, I am not bringing any dependents with me."
+    },
+    {
+      "id": 4,
+      "question": "Do you have any family members who lived outside of their home country?",
+      "ideal_answer": "No Sir/Ma'am, I am the only one who is going outside of my home country."
+    },
+    {
+      "id": 5,
+      "question": "Have you ever been refused entry in any other countries?",
+      "ideal_answer": "No Sir/Ma'am, I have applied for the first time."
+    },
+    {
+      "id": 6,
+      "question": "Why did you choose the UK for your master's education?",
+      "ideal_answer": "The UK is home to top-ranked universities with world-class education and globally recognized degrees. The Master's program takes only one year, saving time and money. Education focuses on practical learning with highly qualified staff. The UK offers excellent healthcare, transportation, and safety. Also, many UK universities accept applications based on Medium of Instruction (MOI) rather than IELTS. Finally, the UK encourages innovation and research, and its proximity to Europe allows for travel."
+    },
+    {
+      "id": 7,
+      "question": "Why have you not selected your own country (India)?",
+      "ideal_answer": "In India, old teaching methods and theoretical learning are still prevalent, whereas I want practical knowledge. Indian Master's programs take two years, while the UK takes only one. UK classes are smaller (14-15 students) compared to India (40-50), allowing for personalized attention. Studying in the UK improves my English skills and offers global exposure, independence, and cross-cultural skills that are highly valued in India."
+    },
+    {
+      "id": 8,
+      "question": "Did you consider any other countries besides the UK, like Canada or USA?",
+      "ideal_answer": "Yes, I compared them. Canada has high tuition (45,000 CAD) and hidden healthcare costs. The USA is very expensive (65,000 USD tuition + high living costs). Both countries usually require 2-year Master's degrees, meaning a longer time studying. They also require tough entrance exams like GRE/GMAT and have complicated visa processes. The UK offers a 1-year course, lower costs, and a simpler process."
+    },
+    {
+      "id": 9,
+      "question": "What is your living expense budget for the UK?",
+      "ideal_answer": "For Inner London, my estimated expenses are: 150-200 pounds for travel, 80-90 for stationery, 100-120 for laundry, and 300-400 for food. My current living expenses will be 1,529 Pounds per month, totaling 13,761 Pounds for 9 months."
+    }
+  ]
